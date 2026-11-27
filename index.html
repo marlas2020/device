@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html class="page" lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <title>Девайс - интернет-магазин техники</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" type="image/png" sizes="16x16" href="./img/favicon/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="./img/favicon/android-chrome-512x512.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="./img/favicon/android-chrome-192x192.png">
+  </head>
+  <body>
+    <header class="page-header">
+      <div class="header-container">
+        <a class="logo-top" href="index.html">
+          <svg xmlns="http://www.w3.org/2000/svg" width="145" height="36" viewBox="0 0 145 36"><path d="M27.22 0v35.3h-7.6v-2.4c-1.7 1.9-4.1 3.1-7.51 3.1C5.5 36 0 30.2 0 22.7S5.5 9.4 12.1 9.4c3.41 0 5.91 1.2 7.51 3.1V0zm-7.6 22.7c0-3.8-2.5-6.2-6.01-6.2s-6 2.4-6 6.2 2.5 6.2 6 6.2c3.5-.1 6-2.4 6-6.2M43.73 29.2c2.1 0 3.8-.8 4.8-1.9l6.1 3.5c-2.5 3.4-6.2 5.2-11 5.2-8.6 0-14.01-5.8-14.01-13.3s5.4-13.3 13.4-13.3c7.41 0 12.82 5.7 12.82 13.3q0 1.65-.3 3H37.63c1 2.6 3.3 3.5 6.1 3.5m4.6-9.1c-.8-2.9-3.1-4-5.4-4-2.9 0-4.8 1.4-5.5 4zM82.16 10.1l-9.31 25.2h-8.6l-9.31-25.2h8.4l5.3 16 5.31-16zM83.46 10.1h7.6v25.2h-7.6zM93.67 22.7c0-7.5 5.7-13.3 13.4-13.3 4.9 0 9.21 2.6 11.41 6.5l-6.6 3.8c-.9-1.8-2.7-2.8-4.9-2.8-3.3 0-5.71 2.4-5.71 5.8 0 3.5 2.4 5.8 5.7 5.8 2.2 0 4.1-1.1 4.9-2.8l6.61 3.8c-2.1 3.9-6.4 6.5-11.4 6.5-7.71 0-13.41-5.8-13.41-13.3M132.9 29.2c2.1 0 3.8-.8 4.8-1.9l6.1 3.5c-2.5 3.4-6.2 5.2-11 5.2-8.61 0-14.02-5.8-14.02-13.3s5.5-13.3 13.41-13.3c7.4 0 12.81 5.7 12.81 13.3q0 1.65-.3 3h-17.91c1 2.6 3.3 3.5 6.1 3.5m4.7-9.1c-.8-2.9-3.1-4-5.4-4-2.91 0-4.81 1.4-5.51 4z"/><path fill="#510094" d="M83.46 0v10.1L91.06 0z"/></svg>
+        </a>
+        <div class="page-header-user-menu">
+          <form class="form-search" action="http://echo.htmlacademy.ru" method="GET">
+            <div class="form-search-ico">
+              <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="16" height="16" viewBox="0 0 16 16"><path d="m15.7 14.3-3.1-3.1A7 7 0 0 0 14 7a7 7 0 1 0-7 7 7 7 0 0 0 4.2-1.4l3.1 3.1c.19.18.38.3.7.3a1 1 0 0 0 1-1 1 1 0 0 0-.3-.7M2 7a5 5 0 1 1 10 0A5 5 0 0 1 2 7"/></svg>
+            </div>
+            <input class="form-search-input" type="text" name="search" placeholder="Поиск по сайту">
+            <button class="form-search-button" type="submit">Найти</button>
+          </form>
+          <div class="navigation-user">
+            <ul class="user-login-list">
+              <li class="user-login-item">
+                <a class="user-login-link" href="#">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="12" fill="none" viewBox="0 0 13 12"><path fill="#000" d="M0 12h13c-.2-2.6-2.1-4.8-4.7-5.5 1-.6 1.7-1.7 1.7-3C10 1.6 8.4 0 6.5 0S3 1.6 3 3.5c0 1.3.7 2.4 1.7 3C2.1 7.2.2 9.4 0 12"/></svg>
+                  Войти
+                </a>
+              </li>
+            </ul>
+            <ul class="user-action-list">
+              <li class="user-action-item">
+                <a class="user-action-link" href="#">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="10" height="12" fill="none" viewBox="0 0 10 12"><g fill="#000" clip-path="url(#a)"><path d="M6 0H4v12h2zM2 4H0v8h2zM10 3H8v9h2z"/></g><defs><clipPath id="a"><path fill="#fff" d="M0 0h10v12H0z"/></clipPath></defs></svg>
+                  Сравнить
+                </a>
+              </li>
+              <li class="user-action-item">
+                <a class="user-action-link" href="#">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="14" fill="none" viewBox="0 0 16 14"><path fill="#000" d="m15.3 5-3.5.2L8.6.3C8.5.1 8.2 0 8 0s-.5.1-.6.3L4.2 5.2H.7c-.4 0-.7.3-.7.7v.2l1.9 6.8c.2.7.7 1.1 1.4 1.1h9.4c.7 0 1.2-.4 1.4-1.1L16 6v-.2c0-.4-.3-.8-.7-.8M8 1.9l2.2 3.2H5.9z"/></svg>
+                  Корзина
+                </a>
+                <div class="popover popover-cart">
+                  <button class="popover-close-button">
+                    2
+                    <span class="visually-hidden">Закрыть</span>
+                  </button>
+                  <div class="popover-content">
+                    <ul class="cart-items-list">
+                      <li class="cart-item">
+                        <a class="cart-link" href="#">
+                          <img class="card-popover-img" src="./img/content/img1.png" width="39" height="43" alt="Любительская селфи-палка">
+                          <span class="cart-title">Любительская селфи-палка</span>
+                        </a>
+                        <button class="cart-item-button" type="button">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10"><path d="M10 .91 9.09 0 5 4.09.91 0 0 .91 4.09 5 0 9.09l.91.91L5 5.91 9.09 10l.91-.91L5.91 5z"/></svg>
+                          <span class="visually-hidden">Удалить из корзины</span>
+                        </button>
+                      </li>
+                      <li class="cart-item">
+                        <a class="cart-link" href="#">
+                          <img class="card-popover-img" src="./img/content/img2.png" width="39" height="43" alt="Профессиональная селфи-палка">
+                          <span class="cart-title">Профессиональная селфи-палка</span>
+                        </a>
+                        <button class="cart-item-button" type="button">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10"><path d="M10 .91 9.09 0 5 4.09.91 0 0 .91 4.09 5 0 9.09l.91.91L5 5.91 9.09 10l.91-.91L5.91 5z"/></svg>
+                          <span class="visually-hidden">Удалить из корзины</span>
+                        </button>
+                      </li>
+                    </ul>
+                    <div class="popover-info">
+                      <p class="popover-info-products">Товаров: 2</p>
+                      <p class="popover-info-sum">Сумма: 2000 ₽</p>
+                    </div>
+                    <button class="popover-button" type="button">Открыть корзину</button>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <nav class="navigation">
+          <div class="navigation-catalog" tabindex="0">
+            <a class="navigation-catalog-link" href="catalog.html">Каталог товаров</a>
+
+            <button class="sort-button" type="submit">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16"><path fill="#000" d="M16 7H9V0H7v7H0v2h7v7h2V9h7z"/></svg>
+            </button>
+          </div>
+          <div class="navigation-dropdown-menu">
+            <ul class="dropdown-menu">
+              <li class="dropdown-menu-item">
+                <a class="dropdown-menu-link" href="#">Виртуальная реальность</a>
+              </li>
+              <li class="dropdown-menu-item">
+                <a class="dropdown-menu-link" href="#">Моноподы для cелфи</a>
+              </li>
+              <li class="dropdown-menu-item">
+                <a class="dropdown-menu-link" href="#">Экшн-камеры</a>
+              </li>
+              <li class="dropdown-menu-item">
+                <a class="dropdown-menu-link" href="#">Фитнес-браслеты</a>
+              </li>
+              <li class="dropdown-menu-item">
+                <a class="dropdown-menu-link" href="#">Умные часы</a>
+              </li>
+              <li class="dropdown-menu-item">
+                <a class="dropdown-menu-link" href="#"></a>
+              </li>
+              <li class="dropdown-menu-item">
+                <a class="dropdown-menu-link" href="#">Квадрокоптеры</a>
+              </li>
+            </ul>
+          </div>
+          <ul class="navigation-list">
+            <li class="navigation-item">
+              <a class="navigation-link" href="about.html">Доставка</a>
+            </li>
+            <li class="navigation-item">
+              <a class="navigation-link" href="about.html">Гарантия</a>
+            </li>
+            <li class="navigation-item">
+              <a class="navigation-link" href="about.html">Контакты</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <div class="page-container">
+        <h1 class="visually-hidden">Интернет-магазин гаджетов</h1>
+        <section class="page-main-slider-promo slider-promo">
+          <h2 class="visually-hidden">Товары месяца</h2>
+          <div class="slider">
+            <p class="slider-num">01</p>
+            <div class="slider-wrapper">
+              <div class="slider-controls">
+                <button class="slider-button slider-prev" type="button">
+                  <span class="visually-hidden">Предыдущее фото</span>
+                </button>
+                <button class="slider-button slider-next" type="button">
+                  <span class="visually-hidden">Следующее фото</span>
+                </button>
+              </div>
+              <ol class="slider-promo-list">
+                <li class="slider-promo-list-item slide-promo--current">
+                  <h3 class="visually-hidden">Квадрокоптер с мощным лазером</h3>
+                  <div class="slide-promo-image-wrapper">
+                    <picture>
+                      <img class="slide-promo-image" src="img/slider/slider-1.png" width="560" height="560"
+                        alt="Квадрокоптер">
+                    </picture>
+                  </div>
+                  <div class="slide-promo-content">
+                    <p class="slide-promo-title">Порхает как бабочка, жалит как пчела!</p>
+                    <p class="slide-promo-description">Этот обычный, на первый взгляд, квадрокоптер оснащен
+                      мощным лазером, замаскированным под стандартную камеру.</p>
+                    <div class="slide-promo-button">
+                      <a class="btn" href="blank.html">Подробнее</a>
+                    </div>
+                    <ul class="slide-promo-specifi-list">
+                      <li class="promo-specifications-item">
+                        <b class="promo-specifications-definition">800 м</b>
+                        <span class="promo-specifications-term">Дальность полета</span>
+                      </li>
+                      <li class="promo-specifications-item">
+                        <b class="promo-specifications-definition">50 м</b>
+                        <span class="promo-specifications-term">Радиус поражения</span>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="slider-promo-list-item slide-promo">
+                  <h3 class="visually-hidden">Умный фитнес-браслет</h3>
+                  <div class="slide-promo-image-wrapper">
+                    <picture>
+                      <img class="slide-promo-image" src="img/slider/slider-2.png" width="560" height="560" alt="Фитнес-браслет">
+                    </picture>
+                  </div>
+                  <div class="slide-promo-content">
+                    <p class="slide-promo-title">Худеем<br>правильно!</p>
+                    <p class="slide-promo-description">Мотивирующие фитнес-браслеты помогут найти в себе силы не&nbsp;пропускать занятия и соблюдать диету.</p>
+                    <a class="slide-promo-button btn" href="blank.html">Подробнее</a>
+                    <dl class="slide-promo-specifications-list promo-specifications-list">
+                      <div class="promo-specifications-list-item">
+                        <dt class="promo-specifications-list-term">Без подзарядки</dt>
+                        <dd class="promo-specifications-list-definition">48 часов</dd>
+                      </div>
+                    </dl>
+                  </div>
+                </li>
+                <li class="slider-promo-list-item slide-promo">
+                  <h3 class="visually-hidden">Длинная палка для селфи</h3>
+                  <div class="slide-promo-image-wrapper">
+                    <picture>
+                      <img class="slide-promo-image" src="img/slider/slider-3.png" width="560" height="560"
+                        alt="Палка для селфи">
+                    </picture>
+                  </div>
+                  <div class="slide-promo-content">
+                    <p class="slide-promo-title">Делай селфи, как&nbsp;Бен&nbsp;Стиллер!</p>
+                    <p class="slide-promo-description">Самая длинная палка для селфи доступна в нашем магазине.<br>Восемь (Восемь, Карл!) метров длиной и весом всего 5 килограмм.</p>
+                    <a class="slide-promo-button btn" href="blank.html">Подробнее</a>
+                    <dl class="slide-promo-specifications-list promo-specifications-list">
+                      <div class="promo-specifications-list-item">
+                        <dt class="promo-specifications-list-term">Длина палки</dt>
+                        <dd class="promo-specifications-list-definition">8,5 м</dd>
+                      </div>
+                      <div class="promo-specifications-list-item">
+                        <dt class="promo-specifications-list-term">Вес палки</dt>
+                        <dd class="promo-specifications-list-definition">5 кг</dd>
+                      </div>
+                      <div class="promo-specifications-list-item">
+                        <dt class="promo-specifications-list-term">Материал</dt>
+                        <dd class="promo-specifications-list-definition">Карбон</dd>
+                      </div>
+                    </dl>
+                  </div>
+                </li>
+              </ol>
+              <div class="slider-promo-controls">
+                <button class="slider-promo-controls-button slider-promo-controls-button--current" type="button" aria-label="1"></button>
+                <button class="slider-promo-controls-button" type="button" aria-label="2"></button>
+                <button class="slider-promo-controls-button" type="button" aria-label="3"></button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="category">
+          <h2 class="visually-hidden">Популярные разделы каталога</h2>
+          <ul class="category-list">
+            <li class="category-item">
+              <a class="category-link" href="#">
+                <div class="category-img">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="97" height="55" fill="none" viewBox="0 0 97 55"><path fill="#363636" d="M84.13 32.64V20c0-1.3 1.05-2.37 2.34-2.37l8.32 1.58v-8.19c0-2.36-1.7-3.43-4.2-4.27L67.4.17c1.62 1.4 1.9 2.04 1.9 4.4v45.21c0 2.36-.46 4.07-1.97 5.21l23.26-7.07c2.4-.83 4.2-4.21 4.2-6.57v-7.91l-8.32 1.57a2.35 2.35 0 0 1-2.34-2.37"/><path fill="#363636" d="m95.13 20.98-7.6-1.45c-1 0-1.82.83-1.82 1.86v9.86c0 1.03.81 1.86 1.82 1.86l7.6-1.43c1.15-.42 1.82-.83 1.82-1.86v-6.99c0-1.02-.76-1.5-1.82-1.85M67.17 4.48c0-5.08-4.23-4.46-4.23-4.46S5.84 4.74 2.84 5.14 0 9.54 0 9.54V45.8c0 3.74 2.6 3.75 2.6 3.75l16.48 1.4L27.2 39.3s1.11-1.83 2.5-1.83c1.4 0 2.44 1.86 2.44 1.86l9.06 13.52s18.9 1.91 22.52 1.91 3.44-5.02 3.44-5.02zM12.98 37.2c-3.7 0-6.7-4.6-6.7-10.27s3-10.28 6.7-10.28 6.7 4.6 6.7 10.28-3 10.27-6.7 10.27m36.16 1.43c-4.66 0-8.44-5.24-8.44-11.7 0-6.47 3.78-11.7 8.44-11.7s8.44 5.23 8.44 11.7-3.78 11.7-8.44 11.7"/></svg>
+                </div>
+                  <span class="category-text">Виртуальная реальность</span>
+              </a>
+            </li>
+            <li class="category-item">
+              <a class="category-link" href="#">
+                <div class="category-img category-img-mono ">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="86" height="117" fill="none" viewBox="0 0 86 117"><path fill="#363636" d="M82.68 4.01H3.18A3.2 3.2 0 0 0 0 7.2V53.6a3.2 3.2 0 0 0 3.19 3.2h79.49a3.2 3.2 0 0 0 3.19-3.2V7.2A3.2 3.2 0 0 0 82.67 4M8.25 37.24h-.23a3.2 3.2 0 0 1-3.18-3.2v-7.28a3.2 3.2 0 0 1 3.18-3.18h.23zM69.48 52.4H13.2v-44h56.28zm8.78-17.86a4.15 4.15 0 1 1 0-8.29 4.15 4.15 0 0 1 0 8.3M54.51 0H31.36v2.76H54.5zM46.47 64.86V61.9h8.04v-2.76H31.36v2.76h8.04v35.24a6.1 6.1 0 0 0-3.63 5.56V117H50.1v-14.3c0-2.5-1.5-4.63-3.63-5.56v-28h4.8l5.04 1.22v-6.71l-5.05 1.21z"/></svg>
+                </div>
+                  <span class="category-text">Моноподы<br> для селфи</span>
+              </a>
+            </li>
+            <li class="category-item">
+              <a class="category-link" href="#">
+                <div class="category-img">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="72" height="87" fill="none" viewBox="0 0 72 87"><path fill="#363636" d="M53.35 1.49c0-.74-.58-1.49-1.31-1.49H9.05c-.73 0-1.38.75-1.38 1.49v3.52h45.68zM54.2 81.8h-9.6V71.44h-6.95v2.5H18.77a3.5 3.5 0 0 0-3.18-2.15H3.56A3.6 3.6 0 0 0 0 75.32v3.02a3.55 3.55 0 0 0 3.56 3.48h12.03c1.52 0 2.8-.9 3.27-2.33h18.79v2.33h-9.52c-.53 0-1.01.44-1.01.97v3.17c0 .54.48 1.05 1.01 1.05H54.2c.53 0 .93-.51.93-1.05v-3.17c0-.53-.4-.97-.93-.97M60.67 12.39a7.04 7.04 0 0 0-6.77-5.05H7.15A7.1 7.1 0 0 0 0 14.36v46.9a7.2 7.2 0 0 0 7.15 7.12H53.9c3.9 0 7.12-3.2 7.12-7.12V50.92a23.3 23.3 0 0 0-.36-38.52M12.24 62.15a5.91 5.91 0 1 1 .02-11.82 5.91 5.91 0 0 1-.02 11.82m5.96-32.6c0 .78-.64 1.42-1.42 1.42H7.84c-.78 0-1.42-.64-1.42-1.42V15.39c0-.79.64-1.43 1.42-1.43h8.94c.78 0 1.42.64 1.42 1.43zm29.56 22.3a20.1 20.1 0 0 1-20.05-20.12 20.1 20.1 0 0 1 20.05-20.12 20.1 20.1 0 0 1 20.06 20.13 20.1 20.1 0 0 1-20.06 20.12"/><path fill="#363636" d="M47.76 43.96a12.2 12.2 0 0 0 12.19-12.23 12.2 12.2 0 0 0-12.19-12.22 12.2 12.2 0 0 0-12.19 12.22 12.2 12.2 0 0 0 12.2 12.23M31.56 33.17a1.44 1.44 0 1 0 0-2.87 1.44 1.44 0 0 0 0 2.87M63.96 33.17a1.44 1.44 0 1 0 0-2.87 1.44 1.44 0 0 0 0 2.87M39.1 19.43a1.44 1.44 0 1 0 0-2.87 1.44 1.44 0 0 0 0 2.87M56.42 46.91a1.43 1.43 0 1 0-.01-2.86 1.43 1.43 0 0 0 0 2.86M55.7 19a1.44 1.44 0 1 0 0-2.87 1.44 1.44 0 0 0 0 2.87M39.83 47.34a1.44 1.44 0 1 0 0-2.87 1.44 1.44 0 0 0 0 2.87"/></svg>
+                </div>
+                <span class="category-text">Экшн-камеры</span>
+              </a>
+            </li>
+            <li class="category-item">
+              <a class="category-link" href="#">
+                <div class="category-img">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="108" height="65" fill="none" viewBox="0 0 108 65"><path fill="#363636" d="M98.97 4.21a10.4 10.4 0 0 1 1.2 4.82v21.1c0 4.62-3.09 8.53-7.24 9.9-1.33 4-3.78 7.86-8.05 10.44-8.68 5.23-31.12 4.83-31.2 4.83s-22.51.4-31.19-4.83a18.7 18.7 0 0 1-8.04-10.28 10.5 10.5 0 0 1-7.76-10.06V9.03c0-1.68.43-3.28 1.14-4.69C4.17 5.24 0 7.06 0 10.57v29.99C0 50.8 11.84 64.99 53.66 64.99s53.65-14.18 53.65-24.43V10.57c0-3.68-4.57-5.49-8.34-6.36"/><path fill="#363636" d="M20.56 38.6h65.52c5.57 0 10.08-4.51 10.08-10.08V10.08C96.16 4.5 91.65 0 86.08 0H20.56A10.1 10.1 0 0 0 10.5 10.07v18.45c0 5.57 4.5 10.08 10.07 10.08m63.13-29a1.57 1.57 0 1 1 0 3.15 1.57 1.57 0 0 1 0-3.14m0 4.05a1.57 1.57 0 1 1 0 3.13 1.57 1.57 0 0 1 0-3.13m0 4.04a1.57 1.57 0 1 1 0 3.13 1.57 1.57 0 0 1 0-3.13m0 3.82a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m0 4.04a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14M79.66 9.61a1.57 1.57 0 1 1 0 3.13 1.57 1.57 0 0 1 0-3.13m0 15.94a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14M75.62 9.61a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m0 4.04a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m0 4.04a1.57 1.57 0 1 1 0 3.13 1.57 1.57 0 0 1 0-3.13m0 3.82a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m0 4.04a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14M67.96 9.61a1.57 1.57 0 1 1 0 3.13 1.57 1.57 0 0 1 0-3.13m0 8.08a1.57 1.57 0 1 1 0 3.13 1.57 1.57 0 0 1 0-3.13m0 3.88a1.57 1.57 0 1 1 0 3.13 1.57 1.57 0 0 1 0-3.13m0 3.98a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14M63.94 9.61a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m0 8.08a1.57 1.57 0 1 1 0 3.13 1.57 1.57 0 0 1 0-3.13m0 7.86a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14M59.89 9.61a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m0 4.04a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m0 4.04a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m0 7.86a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m-8.3-15.94a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m0 4.04a1.57 1.57 0 1 1 0 3.13 1.57 1.57 0 0 1 0-3.13m0 4.04a1.57 1.57 0 1 1 0 3.13 1.57 1.57 0 0 1 0-3.13m0 3.88a1.57 1.57 0 1 1 .01 3.13 1.57 1.57 0 0 1 0-3.13m0 3.98a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m-4.03-11.9a1.57 1.57 0 1 1 0 3.13 1.57 1.57 0 0 1 0-3.13m-8.5-.21a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m0 4.03a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14M35.02 9.4a1.57 1.57 0 1 1 0 3.13 1.57 1.57 0 0 1 0-3.13m0 4.04a1.57 1.57 0 1 1 0 3.13 1.57 1.57 0 0 1 0-3.13m0 4.03a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m0 4.04a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m-4.26-8.08a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.13m0 4.04a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m0 4.04a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m0 4.04a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14M26.3 9.4a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m0 4.04a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m0 4.03a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14m0 4.04a1.57 1.57 0 1 1 0 3.15 1.57 1.57 0 0 1 0-3.15m-4.04-8.08a1.57 1.57 0 1 1 0 3.15 1.57 1.57 0 0 1 0-3.14m0 4.04a1.57 1.57 0 1 1 0 3.14 1.57 1.57 0 0 1 0-3.14"/></svg>
+                </div>
+                <span class="category-text">Фитнес-браслеты</span>
+              </a>
+            </li>
+            <li class="category-item">
+              <a class="category-link" href="#">
+                <div class="category-img">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="56" height="98" fill="none" viewBox="0 0 56 98"><path fill="#363636" d="M54.5 32.2h-1.52v-4.64a9.16 9.16 0 0 0-9.08-9.19H9.08c-5 0-9.08 4.13-9.08 9.19v42.86a9.16 9.16 0 0 0 9.08 9.19H43.9c5 0 9.08-4.13 9.08-9.19v-3.41h1.52c.41 0 .75-.34.75-.76V52.47a.76.76 0 0 0-.76-.77h-1.51v-8.79h1.52c.83 0 1.5-.68 1.5-1.53v-7.65c0-.84-.67-1.53-1.5-1.53m-20.42-3.11c2.93 0 5.3 2.4 5.3 5.36a5.33 5.33 0 0 1-5.3 5.35c-2.92 0-5.3-2.4-5.3-5.35a5.33 5.33 0 0 1 5.3-5.36m-15.13 0c2.92 0 5.3 2.4 5.3 5.36a5.33 5.33 0 0 1-5.3 5.35c-2.93 0-5.3-2.4-5.3-5.35a5.33 5.33 0 0 1 5.3-5.36M5.3 49.39a5.33 5.33 0 0 1 5.3-5.35c2.92 0 5.3 2.4 5.3 5.36a5.33 5.33 0 0 1-5.3 5.36c-2.93 0-5.3-2.4-5.3-5.36m13.65 19.5c-2.93 0-5.3-2.4-5.3-5.35a5.33 5.33 0 0 1 5.3-5.36c2.92 0 5.3 2.4 5.3 5.36a5.33 5.33 0 0 1-5.3 5.35M20.43 49a6.1 6.1 0 0 1 6.06-6.12 6.1 6.1 0 0 1 6.06 6.12 6.1 6.1 0 0 1-6.06 6.13 6.1 6.1 0 0 1-6.05-6.13m13.65 19.9c-2.92 0-5.3-2.4-5.3-5.35a5.33 5.33 0 0 1 5.3-5.36c2.93 0 5.3 2.4 5.3 5.36a5.33 5.33 0 0 1-5.3 5.35m8.3-14.13c-2.92 0-5.3-2.4-5.3-5.36a5.33 5.33 0 0 1 5.3-5.36c2.93 0 5.3 2.4 5.3 5.36a5.33 5.33 0 0 1-5.3 5.36M9.65 15.31h33.68c.85 0 1.44-.68 1.3-1.51l-1.6-10.77A3.7 3.7 0 0 0 39.5 0H13.47a3.7 3.7 0 0 0-3.51 3.03L8.34 13.8c-.12.83.46 1.51 1.3 1.51M43.33 82.67H9.65c-.85 0-1.43.68-1.3 1.52l1.6 10.76a3.7 3.7 0 0 0 3.52 3.03h26.04a3.7 3.7 0 0 0 3.51-3.02l1.62-10.77a1.28 1.28 0 0 0-1.3-1.52"/></svg>
+                </div>
+                <span class="category-text">Умные часы</span>
+              </a>
+            </li>
+            <li class="category-item">
+              <a class="category-link" href="#">
+                <div class="category-img">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="133" height="69" fill="none" viewBox="0 0 133 69"><path fill="#363636" d="M12.05.26C6.51.75 1.84 1.86.58 2.93c-.73.62-.73.62-.24 1.16C1 4.8 4.06 5.73 7.6 6.32c4 .67 12.51.7 13.72.05 1.22-.66 1.63-1.41 1.63-2.98 0-1.62-.62-2.41-2.22-2.85C19.27.15 14.94 0 12.05.26M25.77.49c-.12.28-.25 2.1-.25 4.11 0 4.06.15 3.78-2.2 3.93l-1.03.08-.25 5.09-1.2.28c-2.57.67-3.99 2.6-3.78 5.3.13 1.92 1.03 3.34 2.58 4.08 1.1.52 1.47.54 11.24.54 5.55 0 10.14.08 10.19.18.05.13-1.1 9.4-2.58 20.64-1.44 11.23-2.68 21-2.7 21.67C35.72 68 36.6 69 38.12 69q1.86 0 2.32-1.9c.13-.52 1.5-10.34 3.02-21.83a728 728 0 0 1 2.94-20.86c.1 0 1.08 1.4 2.2 3.13 2.93 4.63 2.4 4.32 7.63 4.32h4.36v5.63l-5.14.08c-4.72.07-5.2.12-5.88.61-1.57 1.16-1.62 1.42-1.62 10.98 0 9.53.02 9.79 1.52 11.05l.85.7H81.7l.85-.7c1.5-1.26 1.52-1.52 1.52-11.05 0-9.56-.05-9.82-1.63-10.98-.67-.49-1.16-.54-5.88-.61l-5.13-.08v-5.63h4.36c5.23 0 4.7.3 7.63-4.32a26 26 0 0 1 2.2-3.13c.07 0 1.42 9.4 2.94 20.86 1.52 11.5 2.89 21.31 3.01 21.83q.47 1.9 2.33 1.9c1.52 0 2.4-1 2.34-2.62-.02-.67-1.26-10.44-2.7-21.67a903 903 0 0 1-2.58-20.64c.05-.1 4.64-.18 10.19-.18 9.77 0 10.13-.02 11.24-.54 1.55-.74 2.45-2.16 2.58-4.08a4.75 4.75 0 0 0-3.8-5.3L110 13.7l-.26-5.09-1.03-.08c-2.34-.15-2.2.13-2.2-3.93 0-2-.12-3.83-.25-4.11-.2-.36-.54-.49-1.37-.49-.61 0-1.23.13-1.42.3-.2.21-.3 1.47-.3 3.94s-.1 3.73-.31 3.93c-.18.18-.9.31-1.65.31-1.63 0-1.66.05-1.66 3.11v2.29H32.48v-2.29c0-3.06-.02-3.1-1.65-3.1-.75 0-1.47-.14-1.65-.32-.2-.2-.31-1.46-.31-3.93s-.1-3.73-.3-3.93C28.37.13 27.75 0 27.13 0c-.82 0-1.16.13-1.37.49M68.62 40.6c2.89.9 5.39 3.4 6.16 6.17.44 1.54.31 4.21-.28 5.78a10.2 10.2 0 0 1-4.57 4.94c-1.29.64-1.75.71-3.92.71s-2.63-.07-3.92-.71a10.2 10.2 0 0 1-4.56-4.94c-.6-1.57-.73-4.24-.29-5.78a9.6 9.6 0 0 1 6.06-6.17 7.6 7.6 0 0 1 5.32 0"/><path fill="#363636" d="M63.8 44.44c-2.04.92-3.51 3.65-3.07 5.73a5.43 5.43 0 0 0 8 3.7 5.3 5.3 0 0 0 2.44-5.78 5.4 5.4 0 0 0-5.16-4.14c-.64 0-1.62.23-2.22.49M36.1.15c-3.93.67-4.52 1.14-4.52 3.45 0 1.82.46 2.41 2.27 2.95 1.55.47 7.17.52 10.5.13 6.86-.82 11.32-2.54 9.7-3.75-1.27-.9-4.9-1.88-9.06-2.39-2.47-.3-8-.54-8.9-.39M89.48.26c-6.31.59-11.86 2.08-11.86 3.18 0 1.73 7.84 3.47 15.63 3.5 5.8 0 7.2-.64 7.2-3.34 0-1.83-.62-2.62-2.38-3.09C96.42.11 92.4 0 89.48.26M112.78.28c-1.78.23-3.02.77-3.43 1.5-.4.76-.31 2.9.15 3.57.93 1.3 1.65 1.46 7.07 1.46 3.66 0 5.8-.13 7.87-.49 3.53-.59 6.6-1.51 7.24-2.23.5-.54.5-.54-.23-1.16-1.34-1.13-5.96-2.18-11.92-2.67-3.48-.29-4.48-.29-6.75.02"/></svg>
+                </div>
+                <span class="category-text">Квадрокоптеры</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="services-container">
+          <h2 class="visually-hidden">Сервис</h2>
+          <div class="services">
+            <ul class="services-controls">
+              <li class="services-controls-item selected">
+                <button class="services-controls-button" type="button">Доставка</button>
+              </li>
+              <li class="services-controls-item">
+                <button class="services-controls-button" type="button">Гарантия</button>
+              </li>
+              <li class="services-controls-item">
+                <button class="services-controls-button" type="button">Кредит</button>
+              </li>
+            </ul>
+            <ul class="services-list">
+              <li class="services-list-item--current service--delivery">
+                <div class="services-info">
+                  <div class="service-content-wrapper">
+                    <h3 class="service-title">Доставка</h3>
+                    <p class="service-description">Мы с удовольствием доставим ваш товар прямо<br>к вашему подъезду совершенно бесплатно! Ведь<br>мы неплохо заработаем, поднимая его на ваш этаж.</p>
+                  </div>
+                  <picture class="services-img">
+                    <img src="../img/icon/services.svg" width="136" height="164" alt="Картинка гарантия">
+                  </picture>
+                </div>
+              </li>
+              <li class="services-list-item service--warranty">
+                <div class="services-info">
+                  <div class="service-content-wrapper">
+                    <h3 class="service-title">Гарантия</h3>
+                    <p class="service-description">Если из-за возгорания купленного у нас товара у вас сгорит дом — не переживайте, мы выдадим вам новый.<br>Товар, не дом, конечно же.</p>
+                  </div>
+                  <picture class="services-img">
+                    <img src="../img/icon/warranty.svg" width="171" height="195" alt="Картинка кредит">
+                  </picture>
+                </div>
+              </li>
+              <li class="services-list-item service--credit">
+                <div class="services-info">
+                  <div class="service-content-wrapper">
+                    <h3 class="service-title">Кредит</h3>
+                    <p class="service-description">Залезть в долговую яму стало проще! Кредитные консультанты подберут для вас наиболее выгодные условия кредита. Выгодные для банка, разумеется.</p>
+                  </div>
+                  <picture class="services-img">
+                    <img src="../img/icon/credit.svg" width="156" height="188" alt="Картинка доставки">
+                  </picture>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="rare">
+          <h2 class="visually-hidden">Доставка редкого товара</h2>
+          <a class="rare-link" href="#">
+            <div class="rare-picture">
+              <svg xmlns="http://www.w3.org/2000/svg" width="47" height="31" fill="none" viewBox="0 0 47 31"><path fill="#000" d="m46.7 15.4-6.5-8.2q-.45-.6-1.2-.6h-8.3V1.5C30.7.7 30 0 29.2 0H1.5C.7 0 0 .7 0 1.5S.7 3 1.5 3h26.2v21.7H15.8c-.6-1.9-2.4-3.3-4.5-3.3-2.6 0-4.8 2.2-4.8 4.8S8.7 31 11.3 31c2.1 0 3.9-1.4 4.5-3.3h13.4c.8 0 1.5-.7 1.5-1.5V9.6h7.6l5.7 7.3v7.9h-2.2c-.6-1.9-2.4-3.3-4.5-3.3-2.6 0-4.8 2.2-4.8 4.8s2.1 4.8 4.8 4.8c2.1 0 3.9-1.4 4.5-3.3h3.7c.8 0 1.5-.7 1.5-1.5v-9.9c0-.4-.1-.7-.3-1M11.3 28c-1 0-1.8-.8-1.8-1.8s.8-1.8 1.8-1.8 1.8.8 1.8 1.8-.9 1.8-1.8 1.8m26.1 0c-1 0-1.8-.8-1.8-1.8s.8-1.8 1.8-1.8 1.8.8 1.8 1.8-.9 1.8-1.8 1.8"/><path fill="#000" d="M19.4 9.6c.8 0 1.5-.7 1.5-1.5s-.7-1.5-1.5-1.5H4.8c-.8 0-1.5.7-1.5 1.5S4 9.6 4.8 9.6zM17.7 14.7c0-.8-.7-1.5-1.5-1.5H1.5c-.8 0-1.5.7-1.5 1.5s.7 1.5 1.5 1.5h14.7c.8 0 1.5-.7 1.5-1.5"/></svg>
+            </div>
+            <span class="rare-description">Доставим редкий товар под заказ</span>
+            <div class="rare-image">
+              <div class="rare-img">
+                <svg xmlns="http://www.w3.org/2000/svg" width="2" height="12" viewBox="0 0 2 12"><g clip-path="url(#a)"><path d="M2 0H0v2h2zM2 4H0v8h2z"/></g><defs><clipPath id="a"><path d="M0 0h2v12H0z"/></clipPath></defs></svg>
+              </div>
+            </div>
+          </a>
+        </section>
+
+        <section class="information">
+          <div class="about">
+            <h3 class="about-title">О нас</h3>
+            <ul class="about-list">
+              <li class="about-item">
+                <p class="about-text">Огромный выбор гаджетов не оставит равнодушным гика, который есть в каждом из нас.</p>
+              </li>
+              <li class="about-item">
+                <p class="about-text">Мы можем доставить ваш товар в самые отдаленные точки России! DEVICE работает со многими транспортными компаниями: </p>
+              </li>
+              <li class="about-item">
+                <ul class="сarrier-list">
+                  <li class="сarrier-item">
+                    <a class="сarrier-link" href="https://www.dellin.ru/">Деловые Линии</a>
+                  </li>
+                  <li class="сarrier-item">
+                    <a class="сarrier-link" href="https://www.cdek.ru/ru/">СDЕК</a>
+                  </li>
+                  <li class="сarrier-item">
+                    <a class="сarrier-link" href="https://dostavka.yandex.ru/boxberry/">Boxberry</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="about-item about-btn">
+                <a class="btn" href="#">Подробнее о нас</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contacts">
+            <h3 class="contacts-title">Контакты</h3>
+            <ul class="contacts-list">
+              <li class="contacts-item">
+                <p class="contacts-text">Вы можете забрать товар сами, заехав в наш офис. Заодно, вы сможете проверить работоспособность покупки.</p>
+              </li>
+              <li class="contacts-item">
+                <h4 class="contacts-subtitle">Интернет-магазин «Девайс»</h4>
+                <address class="contacts-address">
+                  <p class="contacts-address-text">Санкт-Петербург, набережная реки Карповки, 5, литера П.</p>
+                  <a class="contacts-phone" href="tel:78128121212">+7(812) 812-12-12</a>
+                </address>
+              </li>
+              <li class="contacts-item">
+                <h4 class="contacts-subtitle">Время работы</h4>
+                <ul class="contacts-schedule">
+                  <li class="contacts-schedule-item">пн—пт: с 10:00 до 22:00</li>
+                  <li class="contacts-schedule-item">сб—вс: с 10:00 до 19:00</li>
+                </ul>
+              </li>
+              <li class="contacts-item contacts-btn">
+                <a class="btn" href="#">Напишите нам</a>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="newsletter">
+          <div class="newsletter-container">
+            <ul class="newsletter-list">
+              <li class="newsletter-item">
+                <h3 class="newsletter-title">Подпишитесь на рассылку</h3>
+              </li>
+              <li class="newsletter-item">
+                <p class="newsletter-text">Еженедельный дайджест с обзорами новинок, <br> длительными тест-драйвами, распаковками, а также акции, спецпредложения и вот это вот всё.</p>
+              </li>
+            </ul>
+            <ul class="newsletter-mail-list">
+              <li class="newsletter-mail-item">
+                <form class="mail-form" action="https://echo.htmlacademy.ru" method="post">
+                  <span class="visually-hidden">Ваш e-mail</span>
+                  <input class="mail-input" type="email" name="email" placeholder="Ваш e-mail">
+                  <button class="mail-button" type="submit">Подписаться</button>
+                </form>
+              </li>
+              <li class="newsletter-mail-item newsletter-its-free-item">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16"><path fill="#08af00" d="m15 1-9 9-5-4v4l5 5 9-10z"/></svg>
+                <p class="newsletter-its-free">Это бесплатно</p>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="page-footer">
+      <div class="footer-container">
+        <section class="footer-contacts">
+          <h2 class="visually-hidden">Адрес магазина Девайс</h2>
+          <a class="footer-logo" href="index.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="145" height="36" viewBox="0 0 145 36"><path d="M27.2 0v35.3h-7.6v-2.4c-1.7 1.9-4.1 3.1-7.5 3.1C5.5 36 0 30.2 0 22.7S5.5 9.4 12.1 9.4c3.4 0 5.9 1.2 7.5 3.1V0zm-7.6 22.7c0-3.8-2.5-6.2-6-6.2s-6 2.4-6 6.2 2.5 6.2 6 6.2c3.5-.1 6-2.4 6-6.2M43.7 29.2c2.1 0 3.8-.8 4.8-1.9l6.1 3.5c-2.5 3.4-6.2 5.2-11 5.2-8.6 0-14-5.8-14-13.3S35 9.4 43 9.4c7.4 0 12.8 5.7 12.8 13.3q0 1.65-.3 3H37.6c1 2.6 3.3 3.5 6.1 3.5m4.6-9.1c-.8-2.9-3.1-4-5.4-4-2.9 0-4.8 1.4-5.5 4zM82.1 10.1l-9.3 25.2h-8.6l-9.3-25.2h8.4l5.3 16 5.3-16zM83.4 10.1H91v25.2h-7.6zM93.6 22.7c0-7.5 5.7-13.3 13.4-13.3 4.9 0 9.2 2.6 11.4 6.5l-6.6 3.8c-.9-1.8-2.7-2.8-4.9-2.8-3.3 0-5.7 2.4-5.7 5.8 0 3.5 2.4 5.8 5.7 5.8 2.2 0 4.1-1.1 4.9-2.8l6.6 3.8C116.3 33.4 112 36 107 36c-7.7 0-13.4-5.8-13.4-13.3M132.8 29.2c2.1 0 3.8-.8 4.8-1.9l6.1 3.5c-2.5 3.4-6.2 5.2-11 5.2-8.6 0-14-5.8-14-13.3s5.5-13.3 13.4-13.3c7.4 0 12.8 5.7 12.8 13.3q0 1.65-.3 3h-17.9c1 2.6 3.3 3.5 6.1 3.5m4.7-9.1c-.8-2.9-3.1-4-5.4-4-2.9 0-4.8 1.4-5.5 4zM83.4 0v10.1L91 0z"/></svg>
+          </a>
+          <address class="footer-contacts-address">
+            <p class="footer-address-text">Санкт-Петербург, набережная реки Карповки, 5, литера П.</p>
+          </address>
+        </section>
+
+        <section class="footer-information">
+          <h2 class="visually-hidden">Информация о магазине девайс</h2>
+          <ul class="footer-services-list">
+            <li class="footer-services-item">
+              <a class="button" href="#">
+                <span class="footer-services-title">Доставка</span>
+              </a>
+            </li>
+            <li class="footer-services-item">
+              <a class="button" href="#">
+                <span class="footer-services-title">Гарантия</span>
+              </a>
+            </li>
+            <li class="footer-services-item">
+              <a class="button" href="#">
+                <span class="footer-services-title">Контакты</span>
+              </a>
+            </li>
+          </ul>
+
+          <h2 class="visually-hidden">Социальные сети магазина Девайс</h2>
+          <ul class="footer-social">
+            <li class="footer-social-item">
+              <a class="footer-social-link" href="https://www.facebook.com/htmlacademy/">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20"/><path fill="#444" d="M22.5 14H25v-3h-3.4c-2.8 0-3.6 1.7-3.6 4.2V17h-2v3h2v9h3v-9h3.3l.6-3H21v-1.5c0-.8.3-1.5 1.5-1.5"/></svg>
+              </a>
+            </li>
+            <li class="footer-social-item">
+              <a class="footer-social-link" href="https://www.instagram.com/htmlacademy/">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20"/><path fill="#444" d="M20 22a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/><path fill="#444" d="M26.7 13.3c-.9-.9-2-1.3-3.4-1.3h-6.6c-2.8 0-4.7 1.9-4.7 4.7v6.6c0 1.4.4 2.6 1.4 3.4.9.9 2 1.3 3.3 1.3h6.6c1.4 0 2.6-.4 3.4-1.3s1.3-2 1.3-3.4v-6.6c0-1.4-.4-2.6-1.3-3.4M20 24.1c-2.2 0-4.1-1.8-4.1-4.1s1.9-4.1 4.1-4.1 4.1 1.8 4.1 4.1-1.9 4.1-4.1 4.1m4.6-7.4c-.7 0-1.3-.5-1.3-1.3s.5-1.3 1.3-1.3c.7 0 1.3.6 1.3 1.3s-.6 1.3-1.3 1.3"/></svg>
+              </a>
+            </li>
+            <li class="footer-social-item">
+              <a class="footer-social-link" href="https://www.twitter.com/htmlacademy_ru/">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20"/><path fill="#444" d="M22.7 13.16c1.5-.5 2.6.3 3.2 1.1.5-.2 1.1-.4 1.7-.6 0 .8-.5 1.4-.8 1.6.7.2 1.2-.4 1.2-.4-.1.9-.9 1.7-1.4 1.9-.2 6.3-2.8 10.4-8.9 10.3h-.4c-.3 0-3.7-.4-4.3-1.8 2 .2 3.4-.4 4.1-1.1-.8-.3-2.4-.4-2.6-2.8.3.2.5.3 1.1.2-1.1-.8-2.3-1.5-2.2-3.5.3.3.9.5 1.2.4-.6-.2-1.8-3.1-.8-4.6 1.6 1.7 3.3 3.4 6.3 3.5.2-2.1 1-3.5 2.6-4.2"/></svg>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="footer-phone">
+          <h2 class="visually-hidden">Телефон магазина Девайс</h2>
+          <a class="footer-phone-link" href="tel:88128121212">Тел.: +7 (812) 812-12-12</a>
+          <p class="visually-hidden">Сделано в</p>
+          <a class="footer-copyright" href="https://htmlacademy.ru/">
+            <svg xmlns="http://www.w3.org/2000/svg" width="115" height="33" viewBox="0 0 115 33"><path d="M0 12.9v2.6h2.5v-2.6zM11.6 4.5c-1.6 0-2.8.7-3.6 1.7h-.1V0h-2v15.5h2v-5.3c0-2.1 1.3-3.6 3.3-3.6 1.8 0 2.9 1.4 2.9 3.2v5.7h2V9.4c.1-3-1.8-4.9-4.5-4.9M26.6 4.8h-4.8V1.1h-2v3.8h-1.9v2h1.9v6c0 1.7 1 2.7 2.7 2.7h4.1v-2h-3.7c-.7 0-1.1-.4-1.1-1.1V6.8h4.8zM41.1 4.6c-1.6 0-2.9.8-3.5 2.1h-.1c-.6-1.2-1.8-2.1-3.4-2.1-1.4 0-2.5.8-3.1 1.8h-.1V4.8H29v10.6h2V10c0-2 1-3.5 2.6-3.5 1.5 0 2.4 1 2.4 2.6v6.3h2V9.8c0-2.4 1.4-3.3 2.6-3.3 1.5 0 2.4 1 2.4 2.6v6.3h2V8.9c.1-2.5-1.4-4.3-3.9-4.3M47.8 12.7c0 1.7 1 2.7 2.8 2.7h2v-2h-1.7c-.7 0-1.1-.4-1.1-1.1V0h-2zM28.9 19.7c-.9-1.1-2.2-1.8-3.9-1.8-3.1 0-5.4 2.3-5.4 5.6s2.3 5.6 5.4 5.6c1.8 0 3-.8 3.8-1.9h.1v1.6h2V18.2h-2zm-3.6 7.4c-2.2 0-3.6-1.6-3.6-3.6s1.4-3.6 3.6-3.6 3.6 1.6 3.6 3.6c0 1.9-1.4 3.6-3.6 3.6M44.2 22c-.5-2.4-2.6-4.1-5.4-4.1a5.4 5.4 0 0 0-5.6 5.6c0 3.1 2.2 5.6 5.6 5.6 2.8 0 4.9-1.8 5.4-4.2h-2.1a3.4 3.4 0 0 1-3.3 2.3c-2.2 0-3.6-1.6-3.6-3.6s1.4-3.6 3.6-3.6c1.6 0 2.8 1 3.3 2.2h2.1zM55.1 19.7c-.9-1.1-2.2-1.8-3.9-1.8-3.1 0-5.4 2.3-5.4 5.6s2.3 5.6 5.4 5.6c1.8 0 3-.8 3.8-1.9h.1v1.6h2V18.2h-2zm-3.6 7.4c-2.2 0-3.6-1.6-3.6-3.6s1.4-3.6 3.6-3.6 3.6 1.6 3.6 3.6c0 1.9-1.5 3.6-3.6 3.6M68.7 19.8c-.9-1.1-2.2-1.9-3.9-1.9-3.1 0-5.4 2.3-5.4 5.6s2.2 5.6 5.4 5.6c1.7 0 3-.8 3.8-1.8h.1v1.5h2V13.4h-2zm-3.6 7.3c-2.2 0-3.6-1.6-3.6-3.6s1.4-3.6 3.6-3.6 3.6 1.6 3.6 3.6c-.1 2-1.5 3.6-3.6 3.6M78.3 17.9c-3.3 0-5.5 2.5-5.5 5.6 0 3 2.1 5.6 5.5 5.6 2.5 0 4.5-1.3 5.2-3.6h-2.1c-.5 1-1.6 1.6-3 1.6-1.9 0-3.3-1.3-3.4-2.9h8.8c.2-3.6-2-6.3-5.5-6.3m0 1.9c1.7 0 3 1 3.3 2.6h-6.5c.3-1.5 1.5-2.6 3.2-2.6M98.2 17.9c-1.6 0-2.9.8-3.6 2h-.1c-.6-1.2-1.8-2-3.4-2-1.4 0-2.5.7-3.1 1.8v-1.5h-1.9v10.6h2v-5.4c0-2 1-3.4 2.6-3.5 1.5 0 2.4 1 2.4 2.6v6.3h2v-5.6c0-2.4 1.4-3.3 2.6-3.3 1.5 0 2.4 1 2.4 2.6v6.3h2v-6.5c.1-2.6-1.4-4.4-3.9-4.4M109.4 27l-3.6-8.9h-2.2l4.8 11.6c-.3.9-.7 1.2-1.7 1.2h-2.5v2h2.5c1.8 0 2.8-.8 3.5-2.6l4.7-12.2h-2.1z"/></svg>
+          </a>
+        </section>
+      </div>
+    </footer>
+
+    <div class="modal-container modal-container-close">
+      <div class="modal modal-delivery">
+        <button class="modal-close" type="button">
+          <span class="visually-hidden">Закрыть</span>
+        </button>
+        <section class="modal-content">
+          <h2 class="modal-title">Доставка под заказ</h2>
+          <form class="delivery-form" action="https://echo.htmlacademy.ru/" method="post">
+            <div class="field-group-top">
+              <div class="field-group field-name">
+                <label class="field-title" for="delivery-name">Ваше имя</label>
+                <input class="delivery-form-field field" type="text" id="delivery-name" name="delivery-name" placeholder="Введите имя">
+                <span class="field-message">Добавьте имя</span>
+              </div>
+              <div class="field-group field-email">
+                <label class="field-title" for="delivery-email">Ваш e-mail:</label>
+                <input class="delivery-form-field field" type="email" id="delivery-email" name="delivery-email" placeholder="Введите e-mail">
+                <span class="field-message field-message-error">Забавный у вас адрес</span>
+              </div>
+            </div>
+            <div class="field-group-bottom">
+              <div class="field-group field-text">
+                <label class="field-title" for="delivery-mail">Что нужно привезти:</label>
+                <input class="delivery-form-field field" type="text" id="delivery-mail" name="delivery-mail" placeholder="В свободной форме">
+              </div>
+              <div class="field-group field-amount">
+                <span class="field-title field-title-info">
+                  <label for="amount">Количество:</label>
+                  <span class="field-info" id="amount-info">
+                    <span class="field-info-text">
+                      Постараемся найти, сколько нужно. Привезём сколько получится по требованиям к провозу багажа.
+                    </span>
+                  </span>
+                </span>
+                <div class="field-number number">
+                  <button class="number-button number-button-minus" type="button">
+                    <span class="visually-hidden">Уменьшить количество</span>
+                  </button>
+                  <input class="number-input field-input" type="number" name="amount" id="amount" placeholder="1" value="1" min="1" step="1">
+                  <button class="number-button number-button-plus" type="button">
+                    <span class="visually-hidden">Увеличить количество</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <button class="delivery-form-button btn" type="submit">Отправить</button>
+          </form>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>
